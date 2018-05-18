@@ -2,7 +2,7 @@
 CommerceMultiLang is an extension module for the MODX premium extra **Commerce** by Modmore.
 It adds multi-lingual products, a product variation system and an ExtJS powered Custom Manager Page (CMP) to manage it all.
 
-[![CommerceMultiLang Product Variations](https://github.com/digitalpenguin/CommerceMultiLang/blob/master/core/components/commercemultilang/docs/img/cml-variations.png "Click to zoom in!")](https://github.com/digitalpenguin/CommerceMultiLang/blob/master/core/components/commercemultilang/docs/img/cml-variations.png)
+[![CommerceMultiLang Product Variations](https://github.com/digitalpenguin/CommerceMultiLang/blob/master/core/components/commercemultilang/docs/img/cml-variations.png "Click to zoom in!")](https://raw.githubusercontent.com/digitalpenguin/CommerceMultiLang/master/core/components/commercemultilang/docs/img/cml-variations.png)
 
 ## Getting Started
 Before installing CommerceMultiLang there is a bit of preparation work that's needed first.
@@ -44,8 +44,19 @@ Each of your contexts need some context settings in addition to the settings use
 
 Here's an example of the settings required. This are the settings for an English context:
 
-[![CommerceMultiLang Context Settings](https://github.com/digitalpenguin/CommerceMultiLang/blob/master/core/components/commercemultilang/docs/img/context-settings.png "Click to zoom in!")](https://github.com/digitalpenguin/CommerceMultiLang/blob/master/core/components/commercemultilang/docs/img/context-settings.png)
+[![CommerceMultiLang Context Settings](https://github.com/digitalpenguin/CommerceMultiLang/blob/master/core/components/commercemultilang/docs/img/context-settings.png "Click to zoom in!")](https://raw.githubusercontent.com/digitalpenguin/CommerceMultiLang/master/core/components/commercemultilang/docs/img/context-settings.png)
 
+Now lets look at each of these settings in turn. All are important.
+
+**LangRouter Settings**
+
+- `base_url` : `/` - This shouldn't be changed unless you are doing something custom with URLs.
+- `error_page` : `7` - Change this to whatever your 404 "Page not found" resource is on this context. The number represents the resource id.
+- `site_start` : `6` - Change to whatever your home/index page is for this context. The number is the resource id.
+- `site_url` : `{url_scheme}{http_host}{base_url}{cultureKey}/` - Don't change this unless you're doing something custom.
+- `cultureKey` : `en` - This setting is used to match the context with a specific language. As this is the English context, we're setting it to *en*.
+
+**Commerce Settings**
 
 
 
