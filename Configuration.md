@@ -43,11 +43,11 @@ There are five resources required by CommerceMultiLang *on each context* to work
 - **Category Parent** - All category resources/pages will go under this resource. CommerceMultiLang won't be able to find categories that are not under this resource. Make sure you set the `commercemultilang.category_root_id` context setting to point at this resource id.
 - **Product Detail Page** - This is a blank viewport resource that will be used by the system to load product details. Just like the error page, you can hide this from menus/tree if you want. You just need to make sure you set the `commercemultilang.product_detail_page` context setting to point at this resource id. (See in the next section).
 
-While you can arrange these resources how like in each resource (except make sure you don't put anything under the category parent resource besides other categories), it is recommended to arrange them like shown in this image:
+While you can arrange these resources however you like in each resource (except make sure you don't put anything under the category parent resource besides other categories), it is recommended to arrange them like shown in this image:
 
 [![CommerceMultiLang Context Settings](https://github.com/digitalpenguin/CommerceMultiLang/blob/master/core/components/commercemultilang/docs/img/resources.png "Click to zoom in!")](https://raw.githubusercontent.com/digitalpenguin/CommerceMultiLang/master/core/components/commercemultilang/docs/img/resources.png)
 
-
+You can see we have a **Shop** resource which under it has the Categories parent, the Cart and the Checkout. There are also some categories added under the categories parent as an example.
 
 #### Context Settings
 
