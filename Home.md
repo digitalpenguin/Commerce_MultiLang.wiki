@@ -6,3 +6,5 @@ It adds multi-lingual products, a product variation system and an ExtJS powered 
 
 ## Getting Started
 Before installing CommerceMultiLang there is a bit of preparation work that's needed first.
+
+To be continued...
