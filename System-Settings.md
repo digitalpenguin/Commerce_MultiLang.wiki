@@ -1,6 +1,10 @@
 *Both core `friendly_urls` and `use_alias_path` system settings need to be turned on!*
 
-There is at the time of writing, only one system setting for CommerceMultiLang, and that is: `commercemultilang.default_lang`. This needs to be set to the language code that is the same as the `cultureKey` context setting on the context with your primary language.
+There is at the time of writing, only one system setting for CommerceMultiLang, and that is: 
+
+`commercemultilang.default_lang`
+
+This needs to be set to the language code that is the same as the `cultureKey` context setting on the context with your primary language.
 
 For example, say you want to use three languages (English, German,French), you would have three contexts set up each with it's own `cultureKey` context setting set to the language code (en,de,fr). 
 
