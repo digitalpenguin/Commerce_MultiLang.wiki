@@ -2,7 +2,7 @@
 CommerceMultiLang is an extension module for the MODX premium extra **Commerce** by Modmore.
 It adds multi-lingual products, a product variation system and an ExtJS powered Custom Manager Page (CMP) to manage it all.
 
-![CommerceMultiLang Product Variations](https://github.com/digitalpenguin/CommerceMultiLang/blob/master/core/components/commercemultilang/docs/img/cml-variations.png)
+[![CommerceMultiLang Product Variations](https://github.com/digitalpenguin/CommerceMultiLang/blob/master/core/components/commercemultilang/docs/img/cml-variations.png "Click to zoom in!")](https://github.com/digitalpenguin/CommerceMultiLang/blob/master/core/components/commercemultilang/docs/img/cml-variations.png)
 
 ## Getting Started
 Before installing CommerceMultiLang there is a bit of preparation work that's needed first.
@@ -42,9 +42,10 @@ The default language is what will be displayed in product grids and main windows
 
 Each of your contexts need some context settings in addition to the settings used by LangRouter. To access these, right-click on the context header and click *Edit context* and then click the *Context Settings* tab.
 
-Here's an example of the settings required. This are the settings for my English context:
+Here's an example of the settings required. This are the settings for an English context:
 
-![CommerceMultiLang Product Variations](https://github.com/digitalpenguin/CommerceMultiLang/blob/master/core/components/commercemultilang/docs/img/context-settings.png)
+[![CommerceMultiLang Context Settings](https://github.com/digitalpenguin/CommerceMultiLang/blob/master/core/components/commercemultilang/docs/img/context-settings.png "Click to zoom in!")](https://github.com/digitalpenguin/CommerceMultiLang/blob/master/core/components/commercemultilang/docs/img/context-settings.png)
+
 
 
 
