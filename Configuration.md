@@ -45,7 +45,7 @@ There are five resources required by CommerceMultiLang *on each context* to work
 
 While you can arrange these resources however you like in each resource (except make sure you don't put anything under the category parent resource besides other categories), it is recommended to arrange them like shown in this image:
 
-[![CommerceMultiLang Context Settings](https://github.com/digitalpenguin/CommerceMultiLang/blob/master/core/components/commercemultilang/docs/img/resources.png "Click to zoom in!")](https://raw.githubusercontent.com/digitalpenguin/CommerceMultiLang/master/core/components/commercemultilang/docs/img/resources.png)
+[![CommerceMultiLang Context Settings](https://github.com/digitalpenguin/CommerceMultiLang/blob/master/core/components/commerce_multilang/docs/img/resources.png "Click to zoom in!")](https://raw.githubusercontent.com/digitalpenguin/CommerceMultiLang/master/core/components/commerce_multilang/docs/img/resources.png)
 
 You can see we have a **Shop** resource which under it has the Categories parent, the Cart and the Checkout. There are also some categories added under the categories parent as an example.
 
@@ -55,7 +55,7 @@ Each of your contexts need some context settings in addition to the settings use
 
 Here's an example of the settings required. This are the settings for an English context:
 
-[![CommerceMultiLang Context Settings](https://github.com/digitalpenguin/CommerceMultiLang/blob/master/core/components/commercemultilang/docs/img/context-settings.png "Click to zoom in!")](https://raw.githubusercontent.com/digitalpenguin/CommerceMultiLang/master/core/components/commercemultilang/docs/img/context-settings.png)
+[![CommerceMultiLang Context Settings](https://github.com/digitalpenguin/CommerceMultiLang/blob/master/core/components/commerce_multilang/docs/img/context-settings.png "Click to zoom in!")](https://raw.githubusercontent.com/digitalpenguin/CommerceMultiLang/master/core/components/commerce_multilang/docs/img/context-settings.png)
 
 Now lets look at each of these settings in turn. All are important.
 
