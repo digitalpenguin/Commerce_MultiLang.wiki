@@ -1,5 +1,5 @@
-# CommerceMultiLang
-CommerceMultiLang is an extension module for the MODX premium extra **Commerce** by Modmore.
-It adds multi-lingual products, a product variation system and an ExtJS powered Custom Manager Page (CMP) to manage it all.
+# Commerce_MultiLang
+Commerce_MultiLang is an extension module for the MODX premium extra **Commerce** by modmore.
+It adds multi-lingual products, a product variation system and a Custom Manager Page (CMP) to manage it all.
 
-[![CommerceMultiLang Product Variations](https://github.com/digitalpenguin/CommerceMultiLang/blob/master/core/components/commercemultilang/docs/img/cml-variations.png "Click to zoom in!")](https://raw.githubusercontent.com/digitalpenguin/CommerceMultiLang/master/core/components/commerce_multilang/docs/img/cml-variations.png)
+[![CommerceMultiLang Product Variations](https://github.com/digitalpenguin/Commerce_MultiLang/blob/master/core/components/commerce_multilang/docs/img/cml-variations.png "Click to zoom in!")](https://raw.githubusercontent.com/digitalpenguin/Commerce_MultiLang/master/core/components/commerce_multilang/docs/img/cml-variations.png)
